@@ -1,0 +1,40 @@
+// Logo component styles
+.logoSection {
+  padding: var(--spacing-lg) var(--spacing-md);
+  width: 100%;
+  transition: background-color var(--transition-fast);
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.05); // Light hover effect
+  }
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast);
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.05); // Light hover effect
+  }
+}
+
+.logoTitle {
+  font-size: var(--font-size-lg);
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--text-light);
+  font-family: var(--font-family);
+}

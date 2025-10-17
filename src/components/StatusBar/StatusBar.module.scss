@@ -1,0 +1,86 @@
+// Status bar styles
+.statusBar {
+  color: var(--white);
+  padding: var(--spacing-xs) var(--spacing-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.time {
+  font-weight: 600;
+}
+
+.statusIcons {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.statusIcon {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+}
+
+.batteryIcon {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.batteryLevel {
+  width: 20px;
+  height: 10px;
+  border: 1px solid var(--white);
+  border-radius: 2px;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    right: -2px;
+    top: 2px;
+    width: 2px;
+    height: 6px;
+    background-color: var(--white);
+    border-radius: 0 1px 1px 0;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 1px;
+    top: 1px;
+    width: 16px;
+    height: 6px;
+    background-color: var(--white);
+    border-radius: 1px;
+  }
+}
+
+// Mobile responsive styles
+@media (max-width: 480px) {
+  .statusBar {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: var(--font-size-xs); // 12px (was 10px)
+  }
+
+  .batteryLevel {
+    width: 16px;
+    height: 8px;
+
+    &::before {
+      width: 12px;
+      height: 4px;
+    }
+  }
+}

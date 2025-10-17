@@ -1,0 +1,123 @@
+// NavItem component styles
+.navItem {
+  /* Auto layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px;
+  gap: var(--spacing-xs);
+
+  height: 40px;
+
+  border-radius: 3px;
+
+  /* Inside auto layout */
+  flex: none;
+  order: 2;
+  align-self: stretch;
+  flex-grow: 0;
+
+  /* Typography */
+  color: var(--text-beige);
+  text-decoration: none;
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -0.04em;
+
+  /* Transitions */
+  transition: all var(--transition-fast);
+  border-bottom: 1px solid transparent;
+  margin-bottom: 2px;
+
+  &:hover {
+    background-color: rgba(234, 229, 213, 0.2);
+    border-bottom-color: transparent;
+
+    .navItemContent {
+      transform: translateX(4px);
+    }
+  }
+
+  &:focus {
+    background-color: var(--text-beige);
+    color: var(--bg-sidebar);
+    outline: none;
+    border-radius: 3px;
+
+    .navItemContent {
+      color: var(--bg-sidebar);
+    }
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.navItemContent {
+  display: flex;
+  align-items: center;
+  flex: none;
+  order: 0;
+  flex-grow: 1;
+  width: 141px;
+  height: 20px;
+  font-family: var(--font-family);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -0.04em;
+  color: var(--text-beige);
+  transition: transform var(--transition-fast);
+}
+
+.navIcon {
+  width: 16px;
+  height: 16px;
+  color: var(--text-beige);
+  opacity: 0.5;
+  transition: color var(--transition-fast);
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+
+  .navItem:hover & {
+    color: var(--text-beige);
+    opacity: 1;
+  }
+
+  .navItem:focus & {
+    color: #253737;
+    opacity: 1;
+  }
+}
+
+.navArrow {
+  width: 16px;
+  height: 16px;
+  opacity: 0.5;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast);
+
+  .navItem:hover & {
+    opacity: 1;
+    transform: translateX(2px);
+  }
+
+  .navItem:focus & {
+    opacity: 1;
+    filter: brightness(0) saturate(100%) invert(19%) sepia(10%) saturate(1091%)
+      hue-rotate(128deg) brightness(93%) contrast(90%);
+  }
+}

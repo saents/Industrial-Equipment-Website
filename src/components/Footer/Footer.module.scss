@@ -1,0 +1,60 @@
+// Footer component styles
+.footer {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-secondary);
+  padding: var(--spacing-lg);
+}
+
+.footerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.copyright {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+  font-weight: 400;
+  margin: 0;
+}
+
+.disclaimer {
+  font-size: var(--font-size-sm);
+  color: var(--text-gray);
+  line-height: 1.4;
+  margin: 0;
+}
+
+// Mobile responsive styles
+@media (max-width: 768px) {
+  .footer {
+    padding: 16px;
+  }
+
+  .footerContent {
+    gap: 8px;
+  }
+
+  .copyright {
+    font-size: var(--font-size-xs);
+  }
+
+  .disclaimer {
+    font-size: var(--font-size-xs);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 12px;
+  }
+
+  .copyright {
+    font-size: var(--font-size-sm); // 14px
+  }
+
+  .disclaimer {
+    font-size: var(--font-size-xs); // 12px
+  }
+}

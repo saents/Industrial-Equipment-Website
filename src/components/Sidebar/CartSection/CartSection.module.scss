@@ -1,0 +1,50 @@
+// Cart wrapper with hover effect - same as logo
+.cartWrapper {
+  width: 100%;
+  flex-shrink: 0;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  background-color: var(--bg-sidebar); // Same as sidebar background
+}
+
+// Cart section inner container
+.cartSection {
+  width: 100%;
+  padding: var(--spacing-md) 16px;
+  border-radius: var(--border-radius-sm); // 4px border radius to match sidebar
+  transition: background-color var(--transition-normal);
+  &:hover {
+    background-color: rgba(
+      255,
+      255,
+      255,
+      0.05
+    ); // Light hover effect - same as logo
+  }
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--text-light);
+  text-decoration: none;
+  font-size: var(--font-size-md);
+  font-family: var(--font-family);
+  transition: color var(--transition-normal);
+}
+
+.cartIcon {
+  width: 16px;
+  height: 16px;
+  transition: opacity var(--transition-normal);
+  filter: brightness(0) saturate(100%) invert(95%) sepia(8%) saturate(696%)
+    hue-rotate(315deg) brightness(101%) contrast(91%); // Convert to #EAE5D5 color
+}
+
+.cartStatus {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+  margin-left: auto;
+}

@@ -1,0 +1,121 @@
+// ButtonOpac component styles
+.buttonOpac {
+  box-sizing: border-box;
+
+  /* Auto layout */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 16px;
+  gap: 11px;
+
+  width: 156px;
+  height: 40px;
+
+  border: 1px solid var(--text-white);
+  border-radius: 4px;
+
+  /* Inside auto layout */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+
+  /* Typography */
+  color: var(--text-white);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  text-decoration: none;
+  text-align: center;
+  line-height: 1;
+
+  /* Interaction */
+  cursor: pointer;
+  background-color: transparent;
+  opacity: 1;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+
+  /* Remove default button styles */
+  outline: none;
+  border-style: solid;
+
+  &:hover {
+    background-color: var(--text-white);
+    opacity: 1;
+    color: var(--text-primary);
+  }
+
+  &:focus {
+    outline: 2px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+
+    &:hover {
+      background-color: transparent;
+      transform: none;
+    }
+  }
+}
+
+// Variants for different sizes
+.buttonOpac.small {
+  width: 120px;
+  height: 32px;
+  padding: 8px 12px;
+  font-size: var(--font-size-sm);
+}
+
+.buttonOpac.large {
+  width: 200px;
+  height: 48px;
+  padding: 16px 20px;
+  font-size: var(--font-size-lg);
+}
+
+.buttonOpac.fullWidth {
+  width: 100%;
+}
+
+// Mobile responsive
+@media (max-width: 768px) {
+  .buttonOpac {
+    width: 140px;
+    height: 36px;
+    padding: 10px 14px;
+    font-size: var(--font-size-sm);
+  }
+
+  .buttonOpac.small {
+    width: 100px;
+    height: 28px;
+    padding: 6px 10px;
+  }
+
+  .buttonOpac.large {
+    width: 180px;
+    height: 44px;
+    padding: 14px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttonOpac {
+    font-size: var(--font-size-md); // 16px (was 14px)
+  }
+
+  .buttonOpac.small {
+    font-size: var(--font-size-sm); // 14px
+  }
+
+  .buttonOpac.large {
+    font-size: var(--font-size-lg); // 18px
+  }
+}

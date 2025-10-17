@@ -1,0 +1,35 @@
+# Ignore artifacts:
+build
+coverage
+.next
+out
+node_modules
+dist
+*.lock
+package-lock.json
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Ignore generated files
+next-env.d.ts
+*.min.js
+*.min.css
+
+# Ignore media files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.mp4
+*.webm
+*.ico
+
+# Ignore font files
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.eot
